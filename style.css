@@ -1,22 +1,82 @@
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    font-family: Helvetica, sans-serif;
+}
+
 #counter{
     display: block;
-    font-size: 3em;
+    font-size: 5em;
     text-align: center;
-    font-family: Helvetica;
+    color: white;
+    margin-bottom: 25px;
+    transition: transform 0.2s ease, color 0.3s ease;
+    animation: fadeIn 1s ease;
 }
 
 #buttonsContainer{
     text-align: center;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 40px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
 }
+
 .buttons{
-    padding: 10px 20px;
-    margin: 5px;
-    border-radius: 30px;
+    padding: 12px 22px;
+    margin: 8px;
+    border: none;
+    border-radius: 12px;
+    font-size: 1em;
+    font-weight: bold;
     color: white;
-    background: #680303;
+    background: #3b82f6;
     cursor: pointer;
-    transition: background-color 0.25s;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 12px rgba(59,130,246,0.3);
 }
+
 .buttons:hover{
-    background: #f90505;
+    background: #2563eb;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(59,130,246,0.45);
+}
+
+.buttons:active{
+    transform: scale(0.95);
+}
+
+#Dcrbtn{
+    background: #ef4444;
+    box-shadow: 0 4px 12px rgba(239,68,68,0.3);
+}
+
+#Dcrbtn:hover{
+    background: #dc2626;
+}
+
+#Rstbtn{
+    background: #64748b;
+    box-shadow: 0 4px 12px rgba(100,116,139,0.3);
+}
+
+#Rstbtn:hover{
+    background: #475569;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
